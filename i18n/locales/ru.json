@@ -1,0 +1,176 @@
+{
+  "common": {
+    "add": "Добавить",
+    "clear": "Очистить",
+    "close": "Закрыть",
+    "copy": "Копировать",
+    "delete": "Удалить",
+    "enabled": "Включено",
+    "export": "Экспорт",
+    "language": "Язык",
+    "load": "Загрузить",
+    "loading": "Загрузка...",
+    "remove": "Удалить",
+    "reset": "Сбросить",
+    "save": "Сохранить",
+    "start": "Запустить",
+    "stop": "Остановить",
+    "theme": "Тема",
+    "undo": "Отменить",
+    "redo": "Повторить"
+  },
+  "editor": {
+    "clearConfirm": "Очистить сцену?",
+    "exportGlb": "Экспорт GLB",
+    "exportGltf": "Экспорт glTF",
+    "exporting": "Экспорт...",
+    "importModel": "Импорт модели",
+    "importing": "Импорт...",
+    "properties": "Свойства",
+    "scene": "Сцена",
+    "sceneObjects": "Объекты сцены",
+    "title": "Конструктор 3D сцен",
+    "tools": "Инструменты"
+  },
+  "panels": {
+    "addPrimitive": "Добавить примитив",
+    "animations": "Анимации",
+    "color": "Цвет",
+    "export": "Экспорт",
+    "lights": "Свет",
+    "material": "Материал",
+    "objects": "Список объектов",
+    "settings": "Настройки",
+    "texture": "Текстура",
+    "transform": "Трансформация",
+    "noObjects": "В сцене нет объектов",
+    "selectObject": "Выберите объект на сцене"
+  },
+  "theme": {
+    "dark": "Темная",
+    "light": "Светлая"
+  },
+  "settings": {
+    "gridStep": "Шаг сетки",
+    "showAxes": "Показывать оси",
+    "showGrid": "Показывать сетку",
+    "snapToGrid": "Привязка к сетке"
+  },
+  "export": {
+    "glb": "GLB",
+    "gltf": "glTF",
+    "html": "HTML iframe"
+  },
+  "auth": {
+    "email": "Email",
+    "login": "Вход",
+    "loginRegister": "Вход / Регистрация",
+    "logout": "Выйти",
+    "password": "Пароль",
+    "register": "Регистрация"
+  },
+  "projects": {
+    "empty": "Сохраненных проектов нет",
+    "loadProject": "Загрузить проект"
+  },
+  "language": {
+    "en": "EN",
+    "ru": "RU"
+  },
+  "transform": {
+    "mode": "Режим трансформации",
+    "move": "Перемещение",
+    "rotate": "Поворот",
+    "scale": "Масштаб"
+  },
+  "primitives": {
+    "box": "Куб",
+    "sphere": "Сфера",
+    "cylinder": "Цилиндр",
+    "cone": "Конус",
+    "plane": "Плоскость",
+    "torus": "Тор",
+    "pyramid": "Пирамида",
+    "hemisphere": "Полусфера"
+  },
+  "properties": {
+    "ambient": "Окружение",
+    "color": "Цвет",
+    "decay": "Затухание",
+    "directional": "Направленный",
+    "distance": "Дистанция",
+    "emissiveColor": "Цвет свечения",
+    "emissiveIntensity": "Сила свечения",
+    "intensity": "Интенсивность",
+    "lights": "Свет",
+    "material": "Материал",
+    "materialType": "Тип материала",
+    "metalness": "Металличность",
+    "missingModel": "Модель отсутствует",
+    "opacity": "Прозрачность",
+    "pointLights": "Точечные источники",
+    "position": "Позиция",
+    "replaceModel": "Заменить модель",
+    "roughness": "Шероховатость",
+    "rotation": "Поворот",
+    "scale": "Масштаб",
+    "selectObject": "Выберите объект для редактирования",
+    "shadows": "Тени",
+    "texture": "Текстура",
+    "textureFile": "Файл текстуры",
+    "uniformScale": "Единый масштаб",
+    "x": "X",
+    "y": "Y",
+    "z": "Z"
+  },
+  "materials": {
+    "basic": "Basic",
+    "phong": "Phong",
+    "physical": "Physical",
+    "standard": "Standard"
+  },
+  "models": {
+    "importedModel": "Импортированная модель"
+  },
+  "texture": {
+    "offsetU": "Смещение U",
+    "offsetV": "Смещение V",
+    "remove": "Удалить текстуру",
+    "repeatU": "Повтор U",
+    "repeatV": "Повтор V"
+  },
+  "animations": {
+    "add": "Добавить анимацию",
+    "axis": "Ось",
+    "duration": "Длительность, мс",
+    "easeIn": "Ease in",
+    "easeInOut": "Ease in out",
+    "easeOut": "Ease out",
+    "easing": "Сглаживание",
+    "empty": "У объекта нет анимаций",
+    "from": "От",
+    "linear": "Linear",
+    "loop": "Цикл",
+    "playing": "воспроизводится",
+    "property": "Свойство",
+    "reset": "Сбросить",
+    "stopped": "остановлено",
+    "title": "Анимации",
+    "to": "До"
+  },
+  "animationProperties": {
+    "position": "Позиция",
+    "rotation": "Поворот",
+    "scale": "Масштаб"
+  },
+  "alerts": {
+    "exportGltfError": "Не удалось экспортировать сцену в glTF/GLB",
+    "importModelError": "Не удалось импортировать GLTF/GLB модель",
+    "loadProjectError": "Не удалось загрузить проекты",
+    "loadSceneError": "Не удалось загрузить сцену",
+    "missingModelsExport": "Некоторые модели отсутствуют и будут экспортированы как placeholder.",
+    "replaceModelConfirm": "Ожидался файл {expected}. Заменить его файлом {actual}?",
+    "replaceModelError": "Не удалось загрузить модель для замены",
+    "saveProjectError": "Не удалось сохранить проект"
+  }
+}

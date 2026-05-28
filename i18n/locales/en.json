@@ -1,0 +1,176 @@
+{
+  "common": {
+    "add": "Add",
+    "clear": "Clear",
+    "close": "Close",
+    "copy": "Copy",
+    "delete": "Delete",
+    "enabled": "Enabled",
+    "export": "Export",
+    "language": "Language",
+    "load": "Load",
+    "loading": "Loading...",
+    "remove": "Remove",
+    "reset": "Reset",
+    "save": "Save",
+    "start": "Start",
+    "stop": "Stop",
+    "theme": "Theme",
+    "undo": "Undo",
+    "redo": "Redo"
+  },
+  "editor": {
+    "clearConfirm": "Clear scene?",
+    "exportGlb": "Export GLB",
+    "exportGltf": "Export glTF",
+    "exporting": "Exporting...",
+    "importModel": "Import model",
+    "importing": "Importing...",
+    "properties": "Properties",
+    "scene": "Scene",
+    "sceneObjects": "Scene objects",
+    "title": "3D Scene Constructor",
+    "tools": "Tools"
+  },
+  "panels": {
+    "addPrimitive": "Add primitive",
+    "animations": "Animations",
+    "color": "Color",
+    "export": "Export",
+    "lights": "Lights",
+    "material": "Material",
+    "objects": "Object list",
+    "settings": "Settings",
+    "texture": "Texture",
+    "transform": "Transform",
+    "noObjects": "No objects in the scene",
+    "selectObject": "Select an object in the scene"
+  },
+  "theme": {
+    "dark": "Dark",
+    "light": "Light"
+  },
+  "settings": {
+    "gridStep": "Grid step",
+    "showAxes": "Show axes",
+    "showGrid": "Show grid",
+    "snapToGrid": "Snap to grid"
+  },
+  "export": {
+    "glb": "GLB",
+    "gltf": "glTF",
+    "html": "HTML iframe"
+  },
+  "auth": {
+    "email": "Email",
+    "login": "Login",
+    "loginRegister": "Login / Register",
+    "logout": "Logout",
+    "password": "Password",
+    "register": "Register"
+  },
+  "projects": {
+    "empty": "No saved projects",
+    "loadProject": "Load project"
+  },
+  "language": {
+    "en": "EN",
+    "ru": "RU"
+  },
+  "transform": {
+    "mode": "Transform mode",
+    "move": "Move",
+    "rotate": "Rotate",
+    "scale": "Scale"
+  },
+  "primitives": {
+    "box": "Box",
+    "sphere": "Sphere",
+    "cylinder": "Cylinder",
+    "cone": "Cone",
+    "plane": "Plane",
+    "torus": "Torus",
+    "pyramid": "Pyramid",
+    "hemisphere": "Hemisphere"
+  },
+  "properties": {
+    "ambient": "Ambient",
+    "color": "Color",
+    "decay": "Decay",
+    "directional": "Directional",
+    "distance": "Distance",
+    "emissiveColor": "Emissive color",
+    "emissiveIntensity": "Emissive intensity",
+    "intensity": "Intensity",
+    "lights": "Lights",
+    "material": "Material",
+    "materialType": "Material type",
+    "metalness": "Metalness",
+    "missingModel": "Missing model",
+    "opacity": "Opacity",
+    "pointLights": "Point lights",
+    "position": "Position",
+    "replaceModel": "Replace model",
+    "roughness": "Roughness",
+    "rotation": "Rotation",
+    "scale": "Scale",
+    "selectObject": "Select an object to edit",
+    "shadows": "Shadows",
+    "texture": "Texture",
+    "textureFile": "Texture file",
+    "uniformScale": "Uniform scale",
+    "x": "X",
+    "y": "Y",
+    "z": "Z"
+  },
+  "materials": {
+    "basic": "Basic",
+    "phong": "Phong",
+    "physical": "Physical",
+    "standard": "Standard"
+  },
+  "models": {
+    "importedModel": "Imported model"
+  },
+  "texture": {
+    "offsetU": "Offset U",
+    "offsetV": "Offset V",
+    "remove": "Remove texture",
+    "repeatU": "Repeat U",
+    "repeatV": "Repeat V"
+  },
+  "animations": {
+    "add": "Add animation",
+    "axis": "Axis",
+    "duration": "Duration, ms",
+    "easeIn": "Ease in",
+    "easeInOut": "Ease in out",
+    "easeOut": "Ease out",
+    "easing": "Easing",
+    "empty": "No animations for this object",
+    "from": "From",
+    "linear": "Linear",
+    "loop": "Loop",
+    "playing": "playing",
+    "property": "Property",
+    "reset": "Reset",
+    "stopped": "stopped",
+    "title": "Animations",
+    "to": "To"
+  },
+  "animationProperties": {
+    "position": "Position",
+    "rotation": "Rotation",
+    "scale": "Scale"
+  },
+  "alerts": {
+    "exportGltfError": "Could not export scene to glTF/GLB",
+    "importModelError": "Could not import GLTF/GLB model",
+    "loadProjectError": "Could not load projects",
+    "loadSceneError": "Could not load scene",
+    "missingModelsExport": "Some models are missing and will be exported as placeholders.",
+    "replaceModelConfirm": "Expected {expected}. Replace it with {actual}?",
+    "replaceModelError": "Could not load replacement model",
+    "saveProjectError": "Could not save project"
+  }
+}

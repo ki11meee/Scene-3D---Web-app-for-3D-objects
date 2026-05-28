@@ -1,0 +1,125 @@
+{
+  "id": "fe30f385-970d-4581-bf6f-04f0c9e1d677",
+  "name": "Новая сцена",
+  "objects": [
+    {
+      "id": "00794c27-9028-4048-aa7a-31d72da11f2e",
+      "type": "box",
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "material": {
+        "type": "standard",
+        "color": "#17eec3",
+        "metalness": 0.5,
+        "roughness": 0.5
+      }
+    },
+    {
+      "id": "7e265d3f-a16b-4826-a530-9fff686f3b62",
+      "type": "box",
+      "position": {
+        "x": 1,
+        "y": 1,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 2,
+        "z": 1
+      },
+      "material": {
+        "type": "standard",
+        "color": "#ec86f3",
+        "metalness": 0.5,
+        "roughness": 0.5
+      }
+    },
+    {
+      "id": "b160aaaf-d2cd-4f11-ae41-d5299f8343ee",
+      "type": "box",
+      "position": {
+        "x": 2,
+        "y": 1.5,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 3,
+        "z": 1
+      },
+      "material": {
+        "type": "standard",
+        "color": "#75e8ff",
+        "metalness": 0.5,
+        "roughness": 0.5
+      }
+    },
+    {
+      "id": "7af98e06-78df-4c59-9a68-cb4e145a2077",
+      "type": "box",
+      "position": {
+        "x": 3,
+        "y": 2,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 4,
+        "z": 1
+      },
+      "material": {
+        "type": "standard",
+        "color": "#c3fe43",
+        "metalness": 0.5,
+        "roughness": 0.5
+      }
+    }
+  ],
+  "camera": {
+    "position": {
+      "x": 0,
+      "y": 0,
+      "z": 5
+    },
+    "target": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "ambientLight": {
+    "color": "#ffffff",
+    "intensity": 0.5
+  },
+  "directionalLights": [],
+  "createdAt": "2025-12-21T19:12:29.012Z",
+  "updatedAt": "2025-12-21T19:12:29.012Z"
+}

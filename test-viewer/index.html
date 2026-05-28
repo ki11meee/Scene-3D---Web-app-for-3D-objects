@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мобильный интернет нового поколения</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #f5f5f5;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 2rem 0;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    nav {
+      background: white;
+      padding: 1rem 0;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+    }
+
+    nav a {
+      color: #667eea;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #764ba2;
+    }
+
+    section {
+      padding: 4rem 0;
+    }
+
+    .hero {
+      background: white;
+      text-align: center;
+      padding: 4rem 0;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      color: #667eea;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #666;
+      max-width: 800px;
+      margin: 0 auto 2rem;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+
+    .feature-card {
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .feature-card h3 {
+      color: #667eea;
+      margin-bottom: 1rem;
+      font-size: 1.5rem;
+    }
+
+    .feature-card p {
+      color: #666;
+    }
+
+    .feature-icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .scene-container {
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      margin: 3rem 0;
+    }
+
+    .scene-container h2 {
+      color: #667eea;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .scene-wrapper {
+      position: relative;
+      width: 100%;
+      height: 600px;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      background: #1a1a1a;
+    }
+
+    .scene-wrapper iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .info-section {
+      background: white;
+      padding: 3rem 0;
+    }
+
+    .info-section h2 {
+      color: #667eea;
+      margin-bottom: 2rem;
+      text-align: center;
+      font-size: 2rem;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .info-item {
+      text-align: center;
+      padding: 1.5rem;
+    }
+
+    .info-item h3 {
+      color: #667eea;
+      margin-bottom: 0.5rem;
+    }
+
+    .info-item p {
+      color: #666;
+    }
+
+    .cta-section {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      text-align: center;
+      padding: 4rem 0;
+    }
+
+    .cta-section h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .cta-section p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      opacity: 0.9;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 1rem 2rem;
+      background: white;
+      color: #667eea;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: 600;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 2rem 0;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      .hero h2 {
+        font-size: 2rem;
+      }
+
+      .scene-wrapper {
+        height: 400px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>🚀 Мобильный интернет нового поколения</h1>
+      <p>Скорость, надежность и инновации в вашем кармане</p>
+    </div>
+  </header>
+
+  <nav>
+    <div class="container">
+      <ul>
+        <li><a href="#home">Главная</a></li>
+        <li><a href="#features">Возможности</a></li>
+        <li><a href="#scene">3D Демонстрация</a></li>
+        <li><a href="#info">О нас</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="container">
+      <h2>Добро пожаловать в будущее связи</h2>
+      <p>
+        Мы предлагаем передовые технологии мобильного интернета, которые 
+        превосходят все ожидания. Высокая скорость, стабильное соединение 
+        и инновационные решения для вашего комфорта.
+      </p>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <h2 style="text-align: center; color: #667eea; margin-bottom: 2rem; font-size: 2rem;">
+        Наши преимущества
+      </h2>
+      <div class="features">
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3>Максимальная скорость</h3>
+          <p>
+            До 1 Гбит/с на мобильных устройствах. Стриминг, игры и работа 
+            без задержек и буферизации.
+          </p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌐</div>
+          <h3>Покрытие 99.9%</h3>
+          <p>
+            Широкая сеть базовых станций обеспечивает стабильное соединение 
+            даже в самых отдаленных уголках страны.
+          </p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔒</div>
+          <h3>Безопасность данных</h3>
+          <p>
+            Защита вашей информации на всех уровнях. Шифрование и 
+            современные протоколы безопасности.
+          </p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📱</div>
+          <h3>Удобные тарифы</h3>
+          <p>
+            Гибкие планы под любые потребности. Без скрытых платежей 
+            и с прозрачными условиями.
+          </p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎯</div>
+          <h3>Технологии 5G</h3>
+          <p>
+            Поддержка новейших стандартов связи. Низкая задержка и 
+            высокая пропускная способность.
+          </p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💡</div>
+          <h3>Инновации</h3>
+          <p>
+            Постоянное развитие и внедрение новых технологий для 
+            улучшения качества связи.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scene" class="scene-container">
+    <div class="container">
+      <h2>Интерактивная 3D демонстрация</h2>
+      <p style="text-align: center; color: #666; margin-bottom: 2rem;">
+        Изучите наши технологии в интерактивном 3D режиме. 
+        Вращайте камеру, приближайте и рассматривайте детали.
+      </p>
+       <div class="scene-wrapper">
+        <iframe src="New scene.html" style="width:100%;height:600px;border:none;"></iframe>
+         <p style="text-align: center; color: #666; margin-top: 12px; font-size: 14px;">
+         </p>
+       </div>
+    </div>
+  </section>
+
+  <section class="info-section" id="info">
+    <div class="container">
+      <h2>Почему выбирают нас</h2>
+      <div class="info-grid">
+        <div class="info-item">
+          <h3>10+ лет</h3>
+          <p>Опыта на рынке</p>
+        </div>
+        <div class="info-item">
+          <h3>5 млн+</h3>
+          <p>Довольных клиентов</p>
+        </div>
+        <div class="info-item">
+          <h3>24/7</h3>
+          <p>Техническая поддержка</p>
+        </div>
+        <div class="info-item">
+          <h3>100+</h3>
+          <p>Городов покрытия</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <h2>Готовы начать?</h2>
+      <p>Присоединяйтесь к миллионам пользователей уже сегодня</p>
+      <a href="#" class="btn">Выбрать тариф</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Мобильный интернет нового поколения. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Функция для загрузки сцены в iframe
+    function loadSceneToViewer(sceneData) {
+      const iframe = document.getElementById('sceneFrame')
+      if (iframe && iframe.contentWindow) {
+        // Сохраняем сцену в localStorage для viewer.html
+        localStorage.setItem('scene', JSON.stringify(sceneData))
+        // Отправляем сообщение в iframe
+        iframe.contentWindow.postMessage({
+          type: 'loadScene',
+          scene: sceneData
+        }, '*')
+        // Перезагружаем iframe для применения изменений
+        iframe.src = iframe.src
+      }
+    }
+
+    // Автоматически проверяем localStorage при загрузке страницы
+    window.addEventListener('DOMContentLoaded', () => {
+      const urlParams = new URLSearchParams(window.location.search)
+      const sceneDataParam = urlParams.get('data')
+      
+      // Если есть данные сцены в URL, используем их
+      if (sceneDataParam) {
+        try {
+          const sceneDataStr = decodeURIComponent(atob(sceneDataParam))
+          const parsedScene = JSON.parse(sceneDataStr)
+          console.log('Найдена сцена в URL параметре, обновляем iframe')
+          updateIframeWithScene(parsedScene)
+          return
+        } catch (error) {
+          console.error('Ошибка декодирования сцены из URL:', error)
+        }
+      }
+      
+      // Иначе пробуем localStorage
+      const sceneData = localStorage.getItem('scene')
+      if (sceneData) {
+        try {
+          const parsedScene = JSON.parse(sceneData)
+          console.log('Найдена сцена в localStorage, загружаем в viewer')
+          // Даём время iframe загрузиться
+          setTimeout(() => {
+            loadSceneToViewer(parsedScene)
+          }, 500)
+        } catch (error) {
+          console.error('Ошибка парсинга сцены из localStorage:', error)
+        }
+      } else {
+        console.log('Сцена не найдена. Создайте сцену в редакторе и нажмите "Экспорт", затем скопируйте URL из консоли')
+      }
+    })
+    
+    // Функция для обновления iframe с данными сцены через URL
+    function updateIframeWithScene(sceneData) {
+      const iframe = document.getElementById('sceneFrame')
+      if (iframe) {
+        const sceneDataJson = JSON.stringify(sceneData)
+        const sceneDataBase64 = btoa(encodeURIComponent(sceneDataJson))
+        iframe.src = `viewer.html?data=${sceneDataBase64}`
+      }
+    }
+
+    // Также слушаем сообщения от родительского окна (если открыто через iframe)
+    window.addEventListener('message', (event) => {
+      if (event.data && event.data.type === 'loadScene') {
+        loadSceneToViewer(event.data.scene)
+      }
+    })
+  </script>
+</body>
+</html>
